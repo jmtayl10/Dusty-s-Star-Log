@@ -1,0 +1,287 @@
+.star-log-page{
+  background-image: url("img/dataBackground.png");
+  font-family: 'Oxanium', sans-serif;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  margin: 0;
+}
+
+.star-log-page h1{
+  color: white;
+  text-align: center;
+  font-size:30px;
+}
+
+
+.star-log-page .navbar {
+  background-color: #EB5E28;
+  border-bottom: 3px dashed #bd3e0c; 
+  padding: 5px 5px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.star-log-page .nav-toggle{
+  display: none;
+}
+
+
+.star-log-page .nav-container {
+  max-width: 100%;
+  height: 50px;
+  margin-top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.star-log-page .nav-logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 1px 1px 0 #0c090a;
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+}
+
+
+.star-log-page .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+
+.star-log-page .nav-item {
+  text-decoration: none;
+  color: white;
+  text-shadow: 1px 1px 0 #0c090a;
+  font-size: 20px;
+  padding: 10px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.star-log-page .link-decor-black{
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 30px;
+    color: black;
+}
+
+.star-log-page .row1{
+  justify-content: center;
+  display: flex; 
+  align-items: center;
+  gap:40px;
+  margin-top: 100px;
+  width: 100%;
+  min-height: 200px; 
+}
+
+.star-log-page .row2{
+  justify-content: center;
+  display: flex; 
+  align-items: center;
+  gap:40px;
+  margin-top: 100px;
+  width: 100%;
+  min-height: 300px; 
+}
+
+.star-log-page .row-img{
+  margin:30px;
+  min-width: 100px;
+    width: 350px;
+    border-radius: 25px;
+}
+
+.star-log-page .mobile-img{
+  display: none;
+}
+
+.star-log-page .row-card{
+  text-align: center;
+  gap: 10px;
+  height: auto;
+  width: 300px;
+  min-width: 100px;
+  background-color: #FFFCF2;
+  border: 3px solid #bd3e0c;
+  border-radius: 25px;
+  padding: 40px 30px;
+  box-shadow: 0 6px 12px black;
+  color: black; 
+  margin: 20px;
+}
+
+.star-log-page .main-card{
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    width: auto;
+    height: auto;
+    margin: 100px;
+    max-width: 90%;
+    min-height: 200px; 
+    background-color: #FFFCF2;
+    border: 3px solid black;
+    border-radius: 25px;
+    padding: 40px 30px;
+    box-shadow: 0 6px 12px black;
+    color: black;
+}
+
+.star-log-page .mobile-cred{
+  display: none;
+}
+
+.star-log-page .cred-row{
+  display: flex; 
+  justify-content: center;
+  gap:10px;
+  margin-top: 10px;
+  width: 100%;
+  height: 50px; 
+}
+
+.star-log-page .leftCred{
+  width: 100%;
+  color: white;
+  font-size: 20px;
+  display: block;
+  margin-left: 100px;
+  
+}
+
+.star-log-page .rightCred{
+  width: 100%;
+  color: white;
+  font-size: 20px;
+  display: block;
+  
+}
+
+.star-log-page footer{
+    color: white;
+    margin-top: 100px;
+    text-align: center;
+}
+
+@media screen and (max-width: 600px){
+
+     /*I used an LLM to figure out a hamburger menu, because the navigation kept squishing together
+    and I needed a better option. I had no clue how to create a hamburger menu before this.*/
+    .star-log-page .cred-row{
+      display: none;
+    }
+
+    .star-log-page .mobile-cred{
+      display: block;
+    }
+
+    .star-log-page .leftCred{
+      display: none;
+    }
+
+    .star-log-page .rightCred{
+      display: none;
+    }
+
+    .star-log-page .navbar{
+      position: relative;
+    }
+
+  .star-log-page .nav-container {
+    flex-wrap: wrap;            
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .star-log-page .nav-toggle {
+    display: block;
+    height: 44px;
+    padding: 0 14px;
+    font-family: inherit;
+    font-size: 16px;
+    background: #EB5E28;
+    color: white;
+    border: 3px solid black;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+
+  .star-log-page .nav-logo {
+  font-size: 20px;
+
+}
+
+  .star-log-page .nav-links {
+    display: none;              
+    flex-direction: column;
+    width: 100%;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+    gap: 8px;
+  }
+
+  .star-log-page .nav-links.open {           
+    display: flex;
+  }
+
+  .star-log-page .nav-item {
+    margin-top: 10px;
+    display: block;
+    padding: 12px;
+    gap: 5px;
+    text-align: center;
+    background-color: #EB5E28;
+    border-bottom: 3px dashed #bd3e0c;
+  }
+
+.star-log-page .row1{
+  display: none;
+}
+
+.star-log-page .row2{
+  justify-content: center;
+  display: flex; 
+  flex-direction: column;
+  align-items: center;
+  gap:40px;
+  margin-top: 100px;
+  width: 100%;
+  min-height: 200px; 
+}
+
+.star-log-page .row-img{
+ display: none;
+}
+
+.star-log-page .mobile-img{
+   display: block;
+   border-radius: 25px;
+    border: 5px solid #bd3e0c;
+    box-shadow: 0 6px 12px black;
+    width: 100%;
+  }
+
+.star-log-page .row-card{
+  gap: 10px;
+  height: auto;
+  width: 300px;
+  background-color: #FFFCF2;
+  border: 3px solid #bd3e0c;
+  border-radius: 25px;
+  padding: 40px 30px;
+  box-shadow: 0 6px 12px black;
+  color: black; 
+  margin: 20px;
+}
+}

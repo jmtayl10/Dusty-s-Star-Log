@@ -1,0 +1,123 @@
+.page-heading {
+  text-align: center;
+}
+
+.page-heading.light {
+  color: white;
+}
+
+.center-text {
+  text-align: center;
+}
+
+.underline-heading {
+  text-decoration: underline;
+}
+
+.page-instructions {
+  max-width: 40rem;
+  margin: 0 auto 1.5rem;
+  color: white;
+  text-align: center;
+}
+
+.source-link {
+  color: black;
+}
+
+#message {
+  margin-bottom: auto;
+}
+
+.hero-bg {
+  background-image: url("img/indeximage2.png");
+}
+
+:where(button.nav-item, button.star-tab) {
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+.message.success {
+  color: #9be7a8;
+}
+
+.message.error {
+  color: #ff9b9b;
+}
+
+.spinner-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 2rem 1rem;
+  color: white;
+}
+
+.spinner {
+  display: inline-block;
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffc300;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.spinner.small {
+  width: 1em;
+  height: 1em;
+  margin-right: 0.4rem;
+  border-width: 2px;
+  vertical-align: -0.15em;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation-duration: 2.5s;
+  }
+}
+
+button:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+#about:focus {
+  outline: none;
+}
+
+body {
+  margin: 0;
+}
+
+.home-page,
+.star-log-page,
+.more-info-page,
+.contact-page,
+.login-page,
+.password-page {
+  min-height: 100vh;
+}
+
+.credit-link {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.credit-link:hover,
+.credit-link:focus-visible {
+  color: #ffc300;
+}
